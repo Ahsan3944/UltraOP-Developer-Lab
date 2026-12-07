@@ -1,5 +1,7 @@
 # UltraOP Developer Lab
 
+[![Node.js tests](https://github.com/Ahsan3944/UltraOP-Developer-Lab/actions/workflows/tests.yml/badge.svg)](https://github.com/Ahsan3944/UltraOP-Developer-Lab/actions/workflows/tests.yml)
+
 A small development workspace for practical, dependency-free Minecraft creator utilities.
 
 ## Chunk coordinate utility
